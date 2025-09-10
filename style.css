@@ -1,0 +1,78 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #111;
+  color: white;
+  height: 100vh;
+  transition: width 0.3s ease;
+  overflow: hidden;
+}
+
+.sidebar .logo {
+  text-align: center;
+  padding: 20px;
+  font-size: 1.5em;
+  background-color: #222;
+  font-weight: bold;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 20px 10px;
+}
+
+.sidebar ul li {
+  padding: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: background 0.2s;
+}
+
+.sidebar ul li:hover {
+  background-color: #333;
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+#toggleBtn {
+  font-size: 20px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border: none;
+  background-color: #111;
+  color: white;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+/* Collapse sidebar */
+.sidebar.collapsed {
+  width: 60px;
+}
+
+.sidebar.collapsed li span {
+  display: none;
+}
+
+.sidebar.collapsed .logo {
+  font-size: 1.2em;
+  padding: 20px 10px;
+}
